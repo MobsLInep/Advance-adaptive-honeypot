@@ -1,0 +1,28 @@
+services:
+  ssh: true
+  ftp: true
+  http: true
+
+ports:
+  ssh: 2222
+  ftp: 2121
+  http: 8080
+
+vulnerability_injection: true
+
+tarpit:
+  enabled: true
+  delay_min: 2
+  delay_max: 8
+
+threat_intel:
+  virustotal_api_key: ""
+  webhook_url: ""
+
+trusted_bypass:
+  enabled: true
+  trusted_ips: []
+  real_ports:
+    ssh: 22
+    ftp: 21
+    http: 8081
